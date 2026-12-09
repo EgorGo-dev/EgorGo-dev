@@ -4,14 +4,14 @@
 [![SQLite](https://img.shields.io/badge/SQLite-3-blue?logo=sqlite)](https://sqlite.org/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-blue?logo=postgresql)](https://postgresql.org/)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
+[![AI-Assisted Engineering](https://img.shields.io/badge/AI--Assisted-Engineering-blueviolet?logo=probot&logoColor=white)](https://github.com/EgorGo-dev)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github)](https://github.com/EgorGo-dev)
 [![GitHub last commit](https://img.shields.io/github/last-commit/EgorGo-dev/EgorGo-dev)](https://github.com/EgorGo-dev/EgorGo-dev)
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Go_задач-200%2B-blue?style=for-the-badge&logo=go" />
-  <img src="https://img.shields.io/badge/SQL_задач-100%2B-green?style=for-the-badge&logo=sqlite" />
-  <img src="https://img.shields.io/badge/Сертификаты-6-orange?style=for-the-badge&logo=academia" />
+  <img src="https://github-readme-stats.vercel.app/api?username=EgorGo-dev&show_icons=true&theme=radical&hide_title=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EgorGo-dev&layout=compact&theme=radical&hide_title=true" alt="Top Languages" />
 </div>
 
 <br>
@@ -24,7 +24,11 @@
 ### 👔 Для рекрутера / работодателя
 
 <details>
-<summary><b>Хотите быстро оценить мой уровень? Начните с этих 5+5 работ</b> (нажмите, чтобы развернуть)</summary>
+<summary><b>Хотите быстро оценить мой уровень? Начните с этих работ</b> (нажмите, чтобы развернуть)</summary>
+
+**🚀 Флагманский проект (High-Load Бэкенд):**
+1. **[DropPlatform](https://github.com/EgorGo-dev/drop-platform)** — Микросервисная платформа для раздачи промокодов. **Командный проект (3 человека) в рамках специализации «Веб-разработка на Go» от Яндекс Лицея (я был Team Lead).** 
+Стек: Go, gRPC, PostgreSQL, Kafka, Redis, Docker. Защита от Race Conditions (`FOR UPDATE SKIP LOCKED`), механизм бронирования (Reserve/Confirm), кэширование и собственный нагрузочный тест.
 
 **Микросервисы (Курс Яндекс Лицея) — от базового к сложному:**
 1. **[Задача 3.1: Базовый gRPC-сервис](./lyceum/struct/STRUCT3_1.md)** *(условие)* — CRUD на gRPC с защитой `sync.Mutex`.
@@ -33,14 +37,14 @@
 4. **[Задача 7.1: Паттерны отказоустойчивости](./lyceum/struct/STRUCT7_1.md)** *(условие)* — Retry, Timeout, Dead Letter Queue.
 5. **[Задача 6.1: Docker + PostgreSQL + gRPC Gateway](./lyceum/struct/STRUCT6_1.md)** *(условие)* — полноценный сервис с БД, миграциями и Docker Compose.
 
-**Алгоритмы, SQL, параллелизм и проекты (Boss Level) — от простого к сложному:**
+**Алгоритмы, SQL, параллелизм (Boss Level) — от простого к сложному:**
 1. **[SQL подзапросы](./work/HARDtask2/hardTask2.sql)** *(условие)* — коррелированные подзапросы, `NOT EXISTS`.
 2. **[REST API & Middleware на Go](./work/HARDtask1/hardTask.go)** *(условие)* — HTTP-сервер с логированием через `slog`, JSON и `sync.Mutex`.
 3. **[calc-api](https://github.com/EgorGo-dev/calc-api)** — мой первый самостоятельный проект.
 4. **[Оконные функции в PostgreSQL](./work/HARDtask3/hardTask3.sql)** *(условие)* — `DISTINCT ON`, `RANK`, сложные CTE.
 5. **[Параллелизм в Go](./work/HARDtask4/hardTask4.go)** *(условие)* — горутины, каналы, семафоры, worker pool.
 
-**Ключевые навыки:** Go · горутины · каналы · gRPC · REST API · Docker · SQL · PostgreSQL · оконные функции · CTE · middleware.
+**Ключевые навыки:** Go · горутины · каналы · gRPC · REST API · Docker · SQL · PostgreSQL · Kafka · Redis · оконные функции · CTE · middleware.
 
 **Статус:** Открыт к стажировкам и учебным проектам.
 
@@ -63,6 +67,7 @@
 - Учусь в [Яндекс Лицее](https://lyceum.yandex.ru/) (направление: Веб-разработка на Go).
 - **1 место** на курсах: Go-1, Go-2, Go-3, SQL.
 - Решил **200+ задач** на Go, активно изучаю SQL (SQLite/PostgreSQL).
+- **Не «вайбкодер»**: использую ИИ для ускорения рутины, но всегда лично проектирую архитектуру, читаю сгенерированный код и провожу ревью перед коммитом. ИИ — мой ассистент, а не автор.
 - Интересуюсь бэкендом, высоконагруженными системами и облаками.
 - Всегда открыт к обсуждению кода и новым идеям.
 
@@ -72,9 +77,11 @@
 ## 🛠 Стек
 
 **Языки и технологии:**  
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![AI-Assisted](https://img.shields.io/badge/AI--Assisted-Engineering-blueviolet?style=for-the-badge&logo=probot&logoColor=white)
 
 **Инструменты:** Git · GitHub · VS Code · Docker Compose
+
+**AI-Assisted Engineering:** LLM API Integration · AI Agents · Yandex Cloud · BYOK (Bring Your Own Key) · Prompt Engineering
 
 **Go — HTTP, gRPC и JSON:** `net/http` · `encoding/json` · `google.golang.org/grpc` · `grpc-gateway`  
 **Go — конкурентность:** `sync` · `context` · `goroutines` · `channels`  
@@ -95,20 +102,36 @@
 | **Задачи на SQL** | 100+ | В процессе изучения |
 | **Сертификаты** | 6 из 7 | Получены |
 | **Текущий курс** | Веб-разработка на Go | В процессе |
-| **Свои проекты** | 1 | Первый готов! |
+| **Свои проекты** | 2 | Второй готов! (Микросервисы) |
 
 ---
 
 <a id="projects"></a>
 ## 🚀 Проекты
 
-### calc-api
+### 🛒 DropPlatform (Микросервисная платформа)
+Высоконагруженный бэкенд для раздачи лимитированных промокодов (дропов). Проект решает проблему пиковых нагрузок и гонок данных (Race Conditions).
 
+**Технологии:**  
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white) ![gRPC](https://img.shields.io/badge/gRPC-244c5a?style=flat) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apache-kafka&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
+
+**Ключевые фичи:**
+*   **Атомарные транзакции:** Защита от дублей и ухода остатков в минус с помощью `UPDATE ... WHERE remaining_count > 0` и `FOR UPDATE SKIP LOCKED`.
+*   **Механизм бронирования (Reserve/Confirm):** Пользователь может забронировать код на 2 минуты, а фоновая горутина (Cleaner) автоматически возвращает просроченные брони в общий пул.
+*   **Кэширование:** Redis для витрины акций с безопасной инвалидацией через `SCAN` (без блокировки базы).
+*   **События (Kafka):** Асинхронная отправка событий о выдаче кодов с поддержкой graceful degradation (NoopPublisher).
+*   **Нагрузочное тестирование:** Собственный тест на Go (lock-free сбор латентности, расчет RPS и p95) для проверки системы под пиковой нагрузкой.
+*   **Инфраструктура:** Полностью упакован в Docker Compose (Postgres, Redis, Nginx) с миграциями и healthcheck'ами.
+
+[**→ Посмотреть проект на GitHub**](https://github.com/EgorGo-dev/drop-platform)
+
+---
+
+### 🧮 calc-api (Первый проект)
 REST API калькулятор на Go. Принимает JSON, считает в горутине, логирует запросы через middleware.
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![HTTP](https://img.shields.io/badge/HTTP-005571?style=flat)
-![JSON](https://img.shields.io/badge/JSON-000000?style=flat&logo=json&logoColor=white)
+**Технологии:**  
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white) ![HTTP](https://img.shields.io/badge/HTTP-005571?style=flat) ![JSON](https://img.shields.io/badge/JSON-000000?style=flat&logo=json&logoColor=white)
 
 [**→ Посмотреть проект**](https://github.com/EgorGo-dev/calc-api)
 
@@ -340,17 +363,18 @@ REST API калькулятор на Go. Принимает JSON, считает
 
 **Уже сделано:**
 - [x] Пройти Go-1, Go-2, Go-3, SQL, Мат. мышление, PostgreSQL
+- [x] Освоить веб-разработку на Go (REST API, gRPC, микросервисная архитектура)
 - [x] Написать свой первый проект — [calc-api](https://github.com/EgorGo-dev/calc-api)
+- [x] Создать второй проект — [DropPlatform](https://github.com/EgorGo-dev/drop-platform) (микросервисы, gRPC, PostgreSQL, Kafka, Docker)
 - [x] Изучить Docker, gRPC и работу с базами данных (PostgreSQL) в рамках курса Лицея
+- [x] **AI-Assisted Engineering:** умею подключать LLM модели и AI-агентов к проекту через API для ускорения написания кода, генерации boilerplate и юнит-тестов (BYOK).
 
 **В процессе:**
-- [ ] Освоить веб-разработку на Go
 - [ ] Углубить знания в алгоритмах и структурах данных
 
 **Планы:**
 - [ ] Познакомиться с Kubernetes
 - [ ] Изучить CI/CD (GitHub Actions)
-- [ ] Создать второй проект — API с базой данных на PostgreSQL
 - [ ] Подготовиться к поступлению в колледж на IT-специальность
 
 ---
@@ -381,9 +405,9 @@ REST API калькулятор на Go. Принимает JSON, считает
 <a id="thanks"></a>
 ## 🙏 Благодарности
 
-- **[Яндекс Лицей](https://lyceum.yandex.ru/)** за отличные курсы — благодаря ему я узнал про Go и вырос как программист. **5 из 6 моих сертификатов — именно от Лицея.**
-- **[Selectel](https://selectel.ru/)** за курс «Погружение в PostgreSQL» — благодаря ему я понял, как работать с PostgreSQL.
-- **[Stepik](https://stepik.org/)** за возможность учиться самостоятельно — здесь я нашёл курсы, которые помогли мне углубить знания и не бросить программирование.
+- **[Яндекс Лицей](https://lyceum.yandex.ru/)** — моя особая и самая искренняя благодарность. Именно эта платформа стала переломным моментом в моем пути. Благодаря их базовым курсам (Go-1, Go-2, Go-3, SQL, Математическое мышление) я заложил прочный фундамент, а на специализации по веб-разработке на Go вырос до понимания микросервисной архитектуры. Они не просто дали мне знания — они не дали мне бросить программирование на полпути, когда было сложно, и показали, что это дело моей жизни. **5 из 6 моих сертификатов — именно от Лицея.**
+- **[Selectel](https://selectel.ru/)** за курс «Погружение в PostgreSQL» — благодаря ему я понял, как работать с базами данных на профессиональном уровне.
+- **[Stepik](https://stepik.org/)** за возможность учиться самостоятельно — здесь я нашёл курсы, которые помогли мне углубить знания и не потерять мотивацию.
 - Всем, кто поддерживает меня звёздочками и добрыми словами.
 
 ---
