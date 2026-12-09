@@ -10,8 +10,8 @@
 [![GitHub last commit](https://img.shields.io/github/last-commit/EgorGo-dev/EgorGo-dev)](https://github.com/EgorGo-dev/EgorGo-dev)
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=EgorGo-dev&show_icons=true&theme=radical&hide_title=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EgorGo-dev&layout=compact&theme=radical&hide_title=true" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=EgorGo-dev&show_icons=true&theme=radical&hide_title=true" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=EgorGo-dev&layout=compact&theme=radical&hide_title=true" alt="Top Languages" />
 </div>
 
 <br>
