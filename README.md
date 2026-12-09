@@ -10,8 +10,8 @@
 [![GitHub last commit](https://img.shields.io/github/last-commit/EgorGo-dev/EgorGo-dev)](https://github.com/EgorGo-dev/EgorGo-dev)
 
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=EgorGo-dev&show_icons=true&theme=radical&hide_title=true" alt="GitHub Stats" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=EgorGo-dev&layout=compact&theme=radical&hide_title=true" alt="Top Languages" />
+  <img src="https://github-readme-stats-nine-omega-19.vercel.app/api?username=EgorGo-dev&show_icons=true&theme=radical&hide_title=true&count_private=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-nine-omega-19.vercel.app/api/top-langs/?username=EgorGo-dev&layout=compact&theme=radical&hide_title=true&count_private=true" alt="Top Languages" />
 </div>
 
 <br>
@@ -123,7 +123,7 @@
 *   **Нагрузочное тестирование:** Собственный тест на Go (lock-free сбор латентности, расчет RPS и p95) для проверки системы под пиковой нагрузкой.
 *   **Инфраструктура:** Полностью упакован в Docker Compose (Postgres, Redis, Nginx) с миграциями и healthcheck'ами.
 
-[**→ Посмотреть проект на GitHub**](https://github.com/EgorGo-dev/drop-platform)
+[**→ Посмотреть проект**](https://github.com/EgorGo-dev/drop-platform)
 
 ---
 
