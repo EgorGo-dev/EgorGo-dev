@@ -1,6 +1,6 @@
 # EgorGo-dev — Go Backend Developer Portfolio
 
-[![CI](https://img.shields.io/github/actions/workflow/status/EgorGo-dev/EgorGo-dev/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/EgorGo-dev/EgorGo-dev/actions/workflows/ci.yml)
+[![CI](https://img.shields.io/github/actions/workflow/status/EgorGo-dev/EgorGo-dev/ci.yml?branch=main)](https://github.com/EgorGo-dev/EgorGo-dev/actions/workflows/ci.yml)
 [![Go](https://img.shields.io/badge/Go-1.26+-00ADD8?logo=go&logoColor=white)](https://go.dev/)
 [![gRPC](https://img.shields.io/badge/gRPC-Protobuf-244c5a?logo=grpc&logoColor=white)](https://grpc.io/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)](https://postgresql.org/)
