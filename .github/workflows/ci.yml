@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: lyceum
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check merge markers in README
+        working-directory: ${{ github.workspace }}
+        run: |
+          if grep -nE '^(<<<<<<<|>>>>>>>)' README.md; then
+            echo "Merge conflict markers found"
+            exit 1
+          fi
+
+      - name: Setup Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: lyceum/go.mod
+          cache-dependency-path: lyceum/go.sum
+
+      - name: Download deps
+        run: go mod download
+
+      - name: Vet
+        run: go vet ./...
+
+      - name: Test
+        run: go test ./...

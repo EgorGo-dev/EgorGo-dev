@@ -1,5 +1,6 @@
-# EgorGo-dev — Мои решения задач по Go
+# EgorGo-dev — Go Backend Developer Portfolio
 
+[![CI](https://img.shields.io/github/actions/workflow/status/EgorGo-dev/EgorGo-dev/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/EgorGo-dev/EgorGo-dev/actions/workflows/ci.yml)
 [![Go](https://img.shields.io/badge/Go-1.26+-00ADD8?logo=go&logoColor=white)](https://go.dev/)
 [![gRPC](https://img.shields.io/badge/gRPC-Protobuf-244c5a?logo=grpc&logoColor=white)](https://grpc.io/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)](https://postgresql.org/)
@@ -20,7 +21,7 @@
 
 <br>
 
-Здесь я храню решения задач по Go из **Яндекс Лицея** и других источников. Репозиторий показывает мой прогресс в изучении языка, владение Git и GitHub.
+Здесь собрано моё портфолио Go-разработчика: микросервисный проект DropPlatform, 200+ решённых задач по Go и SQL, сертификаты Яндекс Лицея и наработки по AI-Assisted Engineering.
 
 ---
 
@@ -81,15 +82,16 @@
 ## 🛠 Стек
 
 **Языки и технологии:**  
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![AI-Assisted](https://img.shields.io/badge/AI--Assisted-Engineering-blueviolet?style=for-the-badge&logo=probot&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![gRPC](https://img.shields.io/badge/gRPC-Protobuf-244c5a?style=for-the-badge&logo=grpc&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-7-DC382D?style=for-the-badge&logo=redis&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-Events-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-Proxy-009639?style=for-the-badge&logo=nginx&logoColor=white) ![AI-Assisted](https://img.shields.io/badge/AI--Assisted-Engineering-blueviolet?style=for-the-badge&logo=probot&logoColor=white)
 
-**Инструменты:** Git · GitHub · VS Code · Docker Compose
+**Инструменты:** Git · GitHub · VS Code · Docker Compose · GitHub Actions
 
 **AI-Assisted Engineering:** LLM API Integration · AI Agents · Yandex Cloud · BYOK (Bring Your Own Key) · Prompt Engineering
 
 **Go — HTTP, gRPC и JSON:** `net/http` · `encoding/json` · `google.golang.org/grpc` · `grpc-gateway`  
 **Go — конкурентность:** `sync` · `context` · `goroutines` · `channels`  
-**Go — работа с данными:** `io` · `os` · `bufio` · `strings` · `strconv` · `database/sql` · `pgxpool`  
+**Go — работа с данными:** `io` · `os` · `bufio` · `strings` · `strconv` · `database/sql` · `pgxpool` · `redis/go-redis/v9`  
+**Go — брокеры:** `segmentio/kafka-go`  
 **Go — конфигурация:** `github.com/joho/godotenv`  
 **Go — логирование и ошибки:** `log` · `log/slog` · `errors` · `go.uber.org/zap`  
 **Go — тестирование:** `testing` · `net/http/httptest`  
@@ -127,7 +129,8 @@
 *   **Нагрузочное тестирование:** Собственный тест на Go (lock-free сбор латентности, расчет RPS и p95) для проверки системы под пиковой нагрузкой.
 *   **Инфраструктура:** Полностью упакован в Docker Compose (Postgres, Redis, Nginx) с миграциями и healthcheck'ами.
 
-[**→ Посмотреть проект**](https://github.com/EgorGo-dev/drop-platform)
+[**→ Посмотреть проект**](https://github.com/EgorGo-dev/drop-platform)  
+📄 **[Презентация проекта (PDF)](https://github.com/EgorGo-dev/drop-platform/blob/main/docs/presentation.pdf)**
 
 ---
 
@@ -372,13 +375,13 @@ REST API калькулятор на Go. Принимает JSON, считает
 - [x] Создать второй проект — [DropPlatform](https://github.com/EgorGo-dev/drop-platform) (микросервисы, gRPC, PostgreSQL, Kafka, Docker)
 - [x] Изучить Docker, gRPC и работу с базами данных (PostgreSQL) в рамках курса Лицея
 - [x] **AI-Assisted Engineering:** умею подключать LLM модели и AI-агентов к проекту через API для ускорения написания кода, генерации boilerplate и юнит-тестов (BYOK).
+- [x] Настроить CI/CD (GitHub Actions): сборка, `go vet`, `go test`
 
 **В процессе:**
 - [ ] Углубить знания в алгоритмах и структурах данных
 
 **Планы:**
 - [ ] Познакомиться с Kubernetes
-- [ ] Изучить CI/CD (GitHub Actions)
 - [ ] Подготовиться к поступлению в колледж на IT-специальность
 
 ---
@@ -402,7 +405,7 @@ REST API калькулятор на Go. Принимает JSON, считает
 - **Математическое мышление для программистов**  
 - **PostgreSQL**
 
-**Планируемые курсы:** `Kubernetes` · `CI/CD` · `System Design`
+**Планируемые курсы:** `Kubernetes` · `System Design`
 
 ---
 
