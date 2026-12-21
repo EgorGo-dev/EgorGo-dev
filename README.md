@@ -91,7 +91,7 @@
 
 **Тестирование и качество:** `go test` · `go vet` · `gofmt` · `httptest` · нагрузочный тест `loadtest/`
 
-**AI-Assisted Engineering:** LLM API Integration · AI Agents (Cline) · DeepSeek API · Yandex Cloud · BYOK (Bring Your Own Key) · Prompt Engineering
+**AI-Assisted Engineering:** LLM API Integration · AI Agents · Yandex Cloud · BYOK (Bring Your Own Key) · Prompt Engineering
 
 **Go — HTTP, gRPC и JSON:** `net/http` · `encoding/json` · `google.golang.org/grpc` · `grpc-gateway`  
 **Go — конкурентность:** `sync` · `context` · `goroutines` · `channels`  
