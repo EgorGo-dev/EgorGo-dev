@@ -81,12 +81,17 @@
 <a id="stack"></a>
 ## 🛠 Стек
 
-**Языки и технологии:**  
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![gRPC](https://img.shields.io/badge/gRPC-Protobuf-244c5a?style=for-the-badge&logo=grpc&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-7-DC382D?style=for-the-badge&logo=redis&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-Events-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-Proxy-009639?style=for-the-badge&logo=nginx&logoColor=white) ![AI-Assisted](https://img.shields.io/badge/AI--Assisted-Engineering-blueviolet?style=for-the-badge&logo=probot&logoColor=white)
+**Язык и протоколы:** Go 1.26+ · gRPC (Protobuf) · REST/HTTP (JSON)
 
-**Инструменты:** Git · GitHub · VS Code · Docker Compose · GitHub Actions
+**Базы данных и брокеры:** PostgreSQL 16 · Redis 7 · SQLite 3 · Apache Kafka
 
-**AI-Assisted Engineering:** LLM API Integration · AI Agents · Yandex Cloud · BYOK (Bring Your Own Key) · Prompt Engineering
+**Инфраструктура:** Docker · Docker Compose · Nginx · Make · protoc · curl · PowerShell / bash
+
+**CI/CD:** GitHub Actions · GitLab CI
+
+**Тестирование и качество:** `go test` · `go vet` · `gofmt` · `httptest` · нагрузочный тест `loadtest/`
+
+**AI-Assisted Engineering:** LLM API Integration · AI Agents (Cline) · DeepSeek API · Yandex Cloud · BYOK (Bring Your Own Key) · Prompt Engineering
 
 **Go — HTTP, gRPC и JSON:** `net/http` · `encoding/json` · `google.golang.org/grpc` · `grpc-gateway`  
 **Go — конкурентность:** `sync` · `context` · `goroutines` · `channels`  
