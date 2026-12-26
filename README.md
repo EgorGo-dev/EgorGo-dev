@@ -51,8 +51,6 @@
 
 **Ключевые навыки:** Go · горутины · каналы · gRPC · REST API · Docker · SQL · PostgreSQL · Kafka · Redis · оконные функции · CTE · middleware.
 
-> 💼 **Открыт к стажировкам и учебным проектам** · [Telegram](https://t.me/GorooGo) · [Email](mailto:gpp220512@gmail.com)
-
 </details>
 
 ---
